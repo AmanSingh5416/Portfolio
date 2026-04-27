@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aman Singh — MERN Stack Developer</title>
+  <link rel="icon" href="https://images.unsplash.com/photo-1751170359998-36c22ed75d33?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GSAP + Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="pre-name">
+      <span>AMAN</span>&nbsp;<span>SINGH</span>
+    </div>
+    <div class="pre-bar-wrap"><div class="pre-bar" id="preBar"></div></div>
+  </div>
+
+  <!-- Nav -->
+  <nav>
+    <div class="nav-logo">Aman.dev</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects-section">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg-text">MERN</div>
+    <div class="hero-tag">Available for work · 2026</div>
+    <h1 class="hero-title">
+      <span class="line"><span>AMAN</span></span>
+      <span class="line"><span><em>SINGH</em></span></span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-desc">
+        Full-stack MERN developer crafting<br>
+        high-performance web experiences.<br>
+        MongoDB · Express · React · Node.js
+      </p>
+      <a href="#contact" class="hero-cta">Let's Build ↗</a>
+    </div>
+    <div class="scroll-line">Scroll</div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="about-left">
+      <div class="about-label">// About Me</div>
+      <h2 class="about-headline">
+        I build things<br>for the <em>web</em>
+      </h2>
+      <p class="about-text">
+        I'm a MERN Stack Developer passionate about creating seamless, scalable full-stack applications. From pixel-perfect UIs to robust REST APIs, I bridge design and engineering to deliver exceptional digital products.
+      </p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-num"><1</div>
+        <div class="stat-label">Years Coding</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">1</div>
+        <div class="stat-label">Happy Client</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">Many</div>
+        <div class="stat-label">Lines of Code</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="section-header">
+      <h2 class="section-title">Skills</h2>
+      <span class="section-count">06 core</span>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">⚛️</div>
+        <div class="skill-name">React.js</div>
+        <div class="skill-desc">Hooks, Context, React Router, Building dynamic, component-driven UIs.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🟢</div>
+        <div class="skill-name">Node.js</div>
+        <div class="skill-desc">Express servers, REST APIs, middleware, auth with JWT & bcrypt.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🍃</div>
+        <div class="skill-name">MongoDB</div>
+        <div class="skill-desc">Mongoose ODM, schema design.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">Frontend</div>
+        <div class="skill-desc">Tailwind CSS, GSAP, responsive layouts, animations.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🔧</div>
+        <div class="skill-name">Dev Tools</div>
+        <div class="skill-desc">Git, GitHub.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🔐</div>
+        <div class="skill-name">Auth & APIs</div>
+        <div class="skill-desc">JWT, OAuth, third-party API connections.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects — Horizontal Pinned Scroll -->
+  <div id="projects-section">
+    <div id="projects-pin">
+      <div class="projects-sticky">
+        <div class="projects-header">
+          <h2 class="section-title">Work</h2>
+          <span class="section-count">→ Scroll</span>
+        </div>
+        <div class="horiz-track-wrap">
+          <div class="horiz-track" id="horizTrack">
+
+            <div class="project-card">
+              <div>
+                <div class="project-num">01 / 05</div>
+                <div class="project-title">Task <br>Manager</div>
+                <div class="project-desc">A scalable REST API built with Node.js, Express, MongoDB featuring JWT authentication and role-based access control.</div>
+              </div>
+              <div class="project-tags">
+                <span><a href="https://github.com/AmanSingh5416/TestCase---primetrade" style="text-decoration: none; color: greenyellow">Link</a></span>
+                <span>MONGODB</span><span>Express</span><span>Node</span><span>JWT</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div>
+                <div class="project-num">02 / 05</div>
+                <div class="project-title">Portfolio<br>Page</div>
+                <div class="project-desc">A bold, animated single-page portfolio for a MERN Stack Developer. Built with vanilla HTML, CSS, and JavaScript — powered by GSAP and Lenis.</div>
+              </div>
+              <div class="project-tags">
+                <span><a href="https://github.com/AmanSingh5416/Portfolio" style="text-decoration: none; color: greenyellow">Link</a></span>
+                <span>HTML</span><span>GSAP</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div>
+                <div class="project-num">03 / 05</div>
+                <div class="project-title">Spotify <br>Clone</div>
+                <div class="project-desc">Designed an interactive user interface using HTML, CSS, and Flexbox/Grid for layout and responsiveness.</div>
+              </div>
+              <div class="project-tags">
+                <span><a href="https://github.com/AmanSingh5416/Spotify-Clone" style="text-decoration: none; color: greenyellow">Link</a></span>
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div>
+                <div class="project-num">04 / 05</div>
+                <div class="project-title">Mental Health <br>Helper AI</div>
+                <div class="project-desc">Designed chatbot-style interaction to simulate supportive conversations and provide basic mental health guidance.</div>
+              </div>
+              <div class="project-tags">
+                <span><a href="https://github.com/ManasRanjanJena253/Mental_Health_Helper_AI" style="text-decoration: none; color: greenyellow">Link</a></span>
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div>
+                <div class="project-num">05 / 05</div>
+                <div class="project-title">DarkStone Stratum: <br>Vegetation Risk Engine</div>
+                <div class="project-desc">Designed a data-driven system to classify risk levels and provide actionable insights for monitoring and prevention.</div>
+              </div>
+              <div class="project-tags">
+                <span><a href="https://github.com/AmanSingh5416" style="text-decoration: none; color: greenyellow">Link</a></span>
+                <span>MONGODB</span><span>Node</span><span>JS</span><span>GIS/Data Processing</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="contact-eyebrow">// Let's connect</div>
+    <h2 class="contact-headline">
+      GOT A<br><em>PROJECT?</em>
+    </h2>
+    <div class="contact-links">
+      <a href="mailto:aman.singh671466@gmail.com" class="contact-link">✉ Aman Singh</a>
+      <a href="https://github.com/AmanSingh5416" target="_blank" class="contact-link">⌥ GitHub</a>
+      <a href="www.linkedin.com/in/amansingh-coder" target="_blank" class="contact-link">⬡ LinkedIn</a>
+      <a href="https://drive.google.com/file/d/1I_qLOCE07ufDV_Y72pv3KBWOtSWUCIcM/view?usp=sharing" class="contact-link">↓ Resume</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 <span class="footer-accent">Aman Singh</span></p>
+  </footer>
+
+  <!-- Main Script -->
+  <script src="main.js"></script>
+
+</body>
+</html>
